@@ -1,0 +1,12 @@
+<?php
+
+/**
+ * CodeSeer config file example.
+ * Copy to your project root as codeseer.php (or set CODESEER_CONFIG_PATH to this file).
+ * Used by the global include (codeseer-global.php) and overrides env vars when present.
+ */
+return [
+    'enable' => true,
+    'host'   => '127.0.0.1',
+    'port'   => 23523,
+];

@@ -1,0 +1,35 @@
+{
+    "name": "codeseer/php",
+    "description": "PHP debugging library – send dumps and traces to CodeSeer desktop app",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "CodeSeer",
+            "homepage": "https://github.com/codeseer"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CodeSeer\\Debug\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CodeSeer\\Debug\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "bin": ["global/codeseer-install.php"],
+    "scripts": {
+        "codeseer:install": "php global/codeseer-install.php install",
+        "codeseer:update": "php global/codeseer-install.php update",
+        "codeseer:uninstall": "php global/codeseer-install.php uninstall"
+    }
+}
